@@ -1,0 +1,10 @@
+dataset	family	one_call_arm	ladder_arm	train_lr
+ETTh1	DiffPTS_patchtst	z0-s1-lhs-ma	z0-s20-lhs-ma	1e-3
+ETTh2	D3U_nllgx	z0-s1-t10-lhs	z0-s10-q-vm0.25	1e-3
+ETTm1	D3U_nllgx	z0-s1-vm1	z0-s20-lhs	1e-3
+ETTm2	RDIT	z0-s1-vm1	z0-s1-vm1	1e-4
+Electricity	DiffPTS_patchtst	z0-s1-lhs-ma	z0-s1-lhs-ma	1e-3
+ExchangeRate	D3U_nllgx	z0-s1-lhs-ma	z0-s3-lhs-ma	1e-3
+ILI	DiffPTS_nsT	z0-s1-q	z0-s3-q	1e-3
+SolarEnergy	DiffPTS_patchtst	z0-s1-lhs	z0-s3-lhs	1e-3
+Traffic	DiffPTS_patchtst	z0-s1-t3-q	z0-s1-t3-q	1e-3
